@@ -23,5 +23,11 @@ export default function FilterIcon({ style, ...rest }: React.ComponentProps<'svg
     </svg>
   );
 }
-
+```
+**Usage**
+```js
+const StyledIcon = styled(<YourIcon>)`
+  color: <your font color>;
+  font-size: <your font size>;
+`
 ```
